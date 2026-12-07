@@ -1,2 +1,3 @@
-# kris-bee-bacon-seo-report
-Kris Bee Bacon SEO report website
+# Kris Bee Bacon SEO Report
+Static site. Push to GitHub, then import the repo in Vercel (Framework: Other, no build command).
+Edit index.html to change content. Images are in /assets.
